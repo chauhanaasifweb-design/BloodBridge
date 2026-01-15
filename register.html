@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register Donor | BloodBridge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Register as Blood Donor</h1>
+
+<form onsubmit="event.preventDefault(); registerDonor();">
+  <input id="name" placeholder="Full Name">
+  <input id="phone" placeholder="Phone Number">
+
+  <select id="blood">
+    <option value="">Select Blood Group</option>
+    <option>A+</option><option>A-</option>
+    <option>B+</option><option>B-</option>
+    <option>AB+</option><option>AB-</option>
+    <option>O+</option><option>O-</option>
+  </select>
+
+  <button type="button" onclick="getUserLocation()">Use My Location</button><br><br>
+  <button type="submit">Register</button>
+</form>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+<script src="firebase.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

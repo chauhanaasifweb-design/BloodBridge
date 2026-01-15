@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BloodBridge</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+
+<h1>🩸 BloodBridge</h1>
+<p>Find nearby blood donors</p>
+
+<button onclick="getUserLocation()">Use My Location</button><br><br>
+
+<select id="searchBlood">
+  <option value="">Select Blood Group</option>
+  <option>A+</option><option>A-</option>
+  <option>B+</option><option>B-</option>
+  <option>AB+</option><option>AB-</option>
+  <option>O+</option><option>O-</option>
+</select>
+
+<button onclick="findDonors()">Find Donors</button>
+
+<h2>Donor List:</h2>
+<ul id="donorList"></ul>
+
+<h2>Map:</h2>
+<div id="map" style="height:400px;width:90%;margin:auto;"></div>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+<script src="firebase.js"></script>
+<script src="app.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</body>
+</html>
